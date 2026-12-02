@@ -98,7 +98,7 @@ window.CONTENT_CONFIG = {
     { id: "FOTO_18", archivo: "rostro-18.jpg", titulo: "Violeta", descripcion: "" },
     { id: "FOTO_19", archivo: "rostro-19.jpg", titulo: "Mariana", descripcion: "" },
     { id: "FOTO_20", archivo: "rostro-20.jpg", titulo: "Maria Clara", descripcion: "" },
-    { id: "FOTO_21", archivo: "rostro-21.jpg", titulo: "Jeronimo D", descripcion: "" },
+    { id: "FOTO_21", archivo: "rostro-21.jpg", titulo: "Geronimo D", descripcion: "" },
     { id: "FOTO_22", archivo: "rostro-22.jpg", titulo: "Jeronimo Matias", descripcion: "" }
   ],
 
@@ -141,7 +141,7 @@ window.CONTENT_CONFIG = {
     { nombre: "Ashly", descripcion: "", archivo: "audio-10.m4a" },
     { nombre: "Zahira", descripcion: "", archivo: "audio-11.m4a" },
     { nombre: "Martina", descripcion: "", archivo: "audio-12.m4a" },
-    { nombre: "Sara Ramirez", descripcion: "", archivo: "audio-13.m4a" },
+    { nombre: "Sara Maria", descripcion: "", archivo: "audio-13.m4a" },
     { nombre: "Antonella", descripcion: "", archivo: "audio-14.m4a" },
     { nombre: "Violeta", descripcion: "", archivo: "audio-15.m4a" },
     { nombre: "Samuel", descripcion: "", archivo: "audio-16.m4a" },

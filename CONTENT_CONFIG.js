@@ -16,11 +16,10 @@ window.CONTENT_CONFIG = {
   /* ---------- 1. Datos generales del proyecto ---------- */
   proyecto: {
     titulo: "Un mensaje para el universo",
-    subtitulo: "James Webb y el Disco de Oro de las Voyager",
+    subtitulo: "James Webb y el Disco de Oro del Voyager",
     presentacion:
-      "Somos estudiantes de sexto grado. En esta exposición te contamos cómo la humanidad " +
-      "observa el universo con instrumentos científicos y cómo ha intentado enviar al espacio " +
-      "un mensaje sobre nuestro planeta.",
+      "Somos estudiantes de la tribu sexto. En esta presentación te mostraremos diferentes etapas " +
+      "de lo que ha sido la tribu este año.",
     firma: "Proyecto realizado por estudiantes de sexto grado.",
     mensajeFinal:
       "Quizás algún día alguien encuentre nuestro mensaje. Mientras tanto, seguimos mirando " +

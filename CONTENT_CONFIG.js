@@ -147,8 +147,8 @@ window.CONTENT_CONFIG = {
     { nombre: "Audio 16", descripcion: "", archivo: "audio-16.m4a" },
     { nombre: "Audio 17", descripcion: "", archivo: "audio-17.m4a" },
     { nombre: "Audio 18", descripcion: "", archivo: "audio-18.m4a" },
-    { nombre: "Audio 19", descripcion: "", archivo: "" },
-    { nombre: "Audio 20", descripcion: "", archivo: "" },
-    { nombre: "Audio 21", descripcion: "", archivo: "" }
+    { nombre: "Audio 19", descripcion: "", archivo: "audio-19.m4a" },
+    { nombre: "Audio 20", descripcion: "", archivo: "audio-20.m4a" },
+    { nombre: "Audio 21", descripcion: "", archivo: "audio-21.m4a" }
   ]
 };

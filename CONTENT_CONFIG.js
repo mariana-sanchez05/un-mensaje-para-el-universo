@@ -102,7 +102,7 @@ window.CONTENT_CONFIG = {
     { id: "FOTO_22", archivo: "rostro-22.jpg", titulo: "Jeronimo Matias", descripcion: "" }
   ],
 
-  /* ---------- 3b. Colegios expandidos (10 fotos) ----------
+  /* ---------- 3b. Colegios expandidos (12 fotos) ----------
      archivo: nombre dentro de assets/images/colegios/  (ej. "colegio-01.jpg") */
   fotosColegios: [
     { id: "COLEGIO_01", archivo: "colegio-01.jpg", titulo: "", descripcion: "" },
@@ -114,7 +114,9 @@ window.CONTENT_CONFIG = {
     { id: "COLEGIO_07", archivo: "colegio-07.jpg", titulo: "", descripcion: "" },
     { id: "COLEGIO_08", archivo: "colegio-08.jpg", titulo: "", descripcion: "" },
     { id: "COLEGIO_09", archivo: "colegio-09.jpg", titulo: "", descripcion: "" },
-    { id: "COLEGIO_10", archivo: "colegio-10.jpg", titulo: "", descripcion: "" }
+    { id: "COLEGIO_10", archivo: "colegio-10.jpg", titulo: "", descripcion: "" },
+    { id: "COLEGIO_11", archivo: "colegio-11.jpg", titulo: "", descripcion: "" },
+    { id: "COLEGIO_12", archivo: "colegio-12.jpg", titulo: "", descripcion: "" }
   ],
 
   /* ---------- 4. Audios ----------

@@ -163,6 +163,9 @@
     } else if (v.tipo === 'archivo') {
       const vid = el('video'); vid.controls = true; vid.preload = 'metadata'; vid.playsInline = true; vid.src = v.enlace; if (!vacio(v.portada)) vid.poster = v.portada;
       vid.onerror = () => art.replaceWith(pendiente(v.titulo || 'Entrevista', 'Este video todavía no está disponible.'));
+      marco.classList.add('vertical');
+      vid.addEventListener('loadedmetadata', () => { if (vid.videoWidth > vid.videoHeight) marco.classList.remove('vertical'); });
+      vid.addEventListener('play', () => document.querySelectorAll('#video video').forEach(o => { if (o !== vid) o.pause(); }));
       marco.append(vid);
     } else { zonaVideo.append(pendiente(v.titulo || 'Entrevista', 'Este video todavía no está disponible.')); return; }
     art.append(marco);

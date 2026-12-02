@@ -45,12 +45,12 @@ window.CONTENT_CONFIG = {
      tipo: "youtube"  -> pega en "enlace" el link del video de YouTube (recomendado: "No listado").
      tipo: "archivo"  -> pega en "enlace" la ruta, ej. "assets/video/entrevista-1.mp4"
      Mientras "enlace" esté vacío, esa entrevista se muestra como "Próximamente". */
-  entrevistasIntro: "Conversamos con personas que nos ayudaron a entender el universo. Mira sus respuestas.",
+  entrevistasIntro: "Mira a nuestros compañeros contar, con sus propias palabras, lo que descubrimos sobre el James Webb y el Disco de Oro.",
   entrevistas: [
-    { titulo: "Entrevista 1", descripcion: "", portada: "", tipo: "youtube", enlace: "" },
-    { titulo: "Entrevista 2", descripcion: "", portada: "", tipo: "youtube", enlace: "" },
-    { titulo: "Entrevista 3", descripcion: "", portada: "", tipo: "youtube", enlace: "" },
-    { titulo: "Entrevista 4", descripcion: "", portada: "", tipo: "youtube", enlace: "" },
+    { titulo: "Entrevista 1", descripcion: "", portada: "assets/video/entrevista-01.jpg", tipo: "archivo", enlace: "assets/video/entrevista-01.mp4" },
+    { titulo: "Entrevista 2", descripcion: "", portada: "assets/video/entrevista-02.jpg", tipo: "archivo", enlace: "assets/video/entrevista-02.mp4" },
+    { titulo: "Entrevista 3", descripcion: "", portada: "assets/video/entrevista-03.jpg", tipo: "archivo", enlace: "assets/video/entrevista-03.mp4" },
+    { titulo: "Entrevista 4", descripcion: "", portada: "assets/video/entrevista-04.jpg", tipo: "archivo", enlace: "assets/video/entrevista-04.mp4" },
     { titulo: "Entrevista 5", descripcion: "", portada: "", tipo: "youtube", enlace: "" },
     { titulo: "Entrevista 6", descripcion: "", portada: "", tipo: "youtube", enlace: "" },
     { titulo: "Entrevista 7", descripcion: "", portada: "", tipo: "youtube", enlace: "" },
@@ -74,7 +74,7 @@ window.CONTENT_CONFIG = {
     { archivo: "", titulo: "", credito: "" }
   ],
 
-  /* ---------- 3. Rostros que vamos a recordar (19 fotos) ----------
+  /* ---------- 3. Rostros que vamos a recordar (20 fotos) ----------
      archivo: nombre del archivo dentro de assets/images/  (ej. "rostro-01.jpg")
      titulo y descripcion son opcionales. */
   fotos: [
@@ -96,7 +96,8 @@ window.CONTENT_CONFIG = {
     { id: "FOTO_16", archivo: "rostro-16.jpg", titulo: "", descripcion: "" },
     { id: "FOTO_17", archivo: "rostro-17.jpg", titulo: "", descripcion: "" },
     { id: "FOTO_18", archivo: "rostro-18.jpg", titulo: "", descripcion: "" },
-    { id: "FOTO_19", archivo: "rostro-19.jpg", titulo: "", descripcion: "" }
+    { id: "FOTO_19", archivo: "rostro-19.jpg", titulo: "", descripcion: "" },
+    { id: "FOTO_20", archivo: "rostro-20.jpg", titulo: "", descripcion: "" }
   ],
 
   /* ---------- 3b. Colegios expandidos (10 fotos) ----------

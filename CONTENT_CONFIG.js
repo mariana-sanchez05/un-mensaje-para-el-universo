@@ -27,6 +27,13 @@ window.CONTENT_CONFIG = {
       "las estrellas, haciendo preguntas y descubriendo el universo."
   },
 
+  /* ---------- 1b. Mensajes cortos de cada sección ----------
+     Una o dos frases que se leen arriba de las fotos y de los audios. */
+  mensajes: {
+    fotos: "Así vivimos nuestro proyecto. Toca cada foto para verla en grande y leer su historia.",
+    audios: "Escucha nuestras voces: cada audio es un pequeño mensaje que quisimos compartir."
+  },
+
   /* ---------- 2. Entrevista en video ----------
      tipo: "youtube"  -> pega en "enlace" el link del video de YouTube.
      tipo: "archivo"  -> pega en "enlace" la ruta, ej. "assets/video/entrevista.mp4"

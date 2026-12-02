@@ -76,7 +76,7 @@
       dibujo: `<circle cx="150" cy="70" r="6" fill="#E87954"/><circle cx="150" cy="70" r="16" fill="#E87954" opacity=".25"/>${[30, 55, 80].map(r2 => `<circle cx="150" cy="70" r="${r2}" fill="none" stroke="#74D7E8" stroke-dasharray="3 6" opacity=".5"/>`).join('')}` }
   ];
   const zonaD = $('webb-descubre');
-  descubrimientos.forEach(d => {
+  if (zonaD) descubrimientos.forEach(d => {
     const t = el('article', 'tarjeta');
     t.innerHTML = `<svg viewBox="0 0 300 140" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${d.dibujo}</svg>`;
     const cuerpo = el('div');
@@ -184,7 +184,14 @@
     img.onerror = () => { ficha.replaceWith(Object.assign(el('div', 'ficha vacia'), { innerHTML: '' })); };
     ficha.append(img, el('span', 'n', num(i + 1)));
     ficha.onclick = () => abrir(listas.findIndex(x => x.n === i + 1));
-    galeria.append(ficha);
+    const caja = el('figure', 'foto'); caja.append(ficha);
+    if (!vacio(f.titulo) || !vacio(f.descripcion)) {
+      const cap = el('figcaption');
+      if (!vacio(f.titulo)) cap.append(el('b', null, f.titulo));
+      if (!vacio(f.descripcion)) cap.append(el('span', null, f.descripcion));
+      caja.append(cap);
+    }
+    galeria.append(caja);
   });
   const visor = $('visor'); let actual = 0, ultimoFoco = null;
   const pintar = () => {

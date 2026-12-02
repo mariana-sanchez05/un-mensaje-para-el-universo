@@ -18,11 +18,11 @@
   <a class="marca" href="#inicio"><span class="punto"></span>Misión Espacial</a>
   <nav class="menu" aria-label="Secciones">
     <a href="#inicio">Inicio</a>
-    <a href="#webb">James Webb</a>
-    <a href="#disco">Disco de Oro</a>
     <a href="#entrevistas">Entrevistas</a>
     <a href="#fotos">Fotografías</a>
     <a href="#audios">Audios</a>
+    <a href="#webb">James Webb</a>
+    <a href="#disco">Disco de Oro</a>
   </nav>
   <div class="progreso" aria-hidden="true"><span id="progreso"></span></div>
 </header>
@@ -51,60 +51,82 @@
     <h1 id="titulo" data-cfg="proyecto.titulo">Un mensaje para el universo</h1>
     <p class="sub" data-cfg="proyecto.subtitulo">James Webb y el Disco de Oro de las Voyager</p>
     <p class="intro" data-cfg="proyecto.presentacion"></p>
-    <a class="boton" href="#webb"><span>Iniciar exploración</span> <span class="flecha">↓</span></a>
+    <a class="boton" href="#entrevistas"><span>Iniciar exploración</span> <span class="flecha">↓</span></a>
+    <nav class="accesos" aria-label="Ir directo a">
+      <a href="#entrevistas"><span class="ico-a">▶</span>Entrevista</a>
+      <a href="#fotos"><span class="ico-a">▦</span>Fotos</a>
+      <a href="#audios"><span class="ico-a">◉</span>Audios</a>
+    </nav>
   </div>
+</section>
+
+<!-- ============ SECCIÓN 4 · ENTREVISTAS ============ -->
+<section id="entrevistas" class="estacion">
+  <div class="cab aparece">
+    <p class="paso">Estación 1 de 5 · Entrevistas</p>
+    <h2 id="video-titulo">Entrevista</h2>
+    <p class="lead" id="video-desc"></p>
+  </div>
+  <div id="video" class="video aparece"></div>
+</section>
+
+<!-- ============ SECCIÓN 5 · FOTOGRAFÍAS ============ -->
+<section id="fotos" class="estacion">
+  <div class="cab aparece">
+    <p class="paso">Estación 2 de 5 · Galería</p>
+    <h2>Nuestras fotografías</h2>
+    <p class="lead" data-cfg="mensajes.fotos"></p>
+    <p class="nota" id="fotos-estado"></p>
+  </div>
+  <div id="galeria" class="galeria"></div>
+</section>
+
+<!-- ============ SECCIÓN 6 · AUDIOS ============ -->
+<section id="audios" class="estacion">
+  <div class="cab aparece">
+    <p class="paso">Estación 3 de 5 · Señales de radio</p>
+    <h2>Archivo de audios</h2>
+    <p class="lead" data-cfg="mensajes.audios"></p>
+    <p class="nota">Toca ▶ para escuchar cada transmisión.</p>
+  </div>
+  <div id="lista-audios" class="audios"></div>
 </section>
 
 <!-- ============ SECCIÓN 2 · JAMES WEBB ============ -->
 <section id="webb" class="estacion tono-webb">
   <div class="cab aparece">
-    <p class="paso">Estación 1 de 5 · Mirar el universo</p>
-    <h2>El telescopio espacial James Webb</h2>
+    <p class="paso">Estación 4 de 5 · Mirar el universo</p>
+    <h2>El telescopio James Webb, en breve</h2>
   </div>
 
   <div class="dos aparece">
     <div class="texto">
-      <p class="grande">Es el telescopio espacial más grande y potente que la humanidad ha lanzado. Fue construido por <b>NASA</b>, la <b>Agencia Espacial Europea (ESA)</b> y la <b>Agencia Espacial Canadiense (CSA)</b>, y despegó el <b>25 de diciembre de 2021</b> en un cohete Ariane 5 desde la Guayana Francesa.</p>
-      <p>Se construyó para ver las primeras galaxias que se formaron después del Big Bang, descubrir cómo nacen las estrellas y los planetas, y estudiar planetas que giran alrededor de otras estrellas.</p>
+      <p class="grande">Es el telescopio espacial más grande y potente que existe. Lo construyeron NASA y las agencias espaciales de Europa y Canadá, y despegó el <b>25 de diciembre de 2021</b>.</p>
+      <p>Observa el universo con <b>luz infrarroja</b>, que nuestros ojos no ven. Así puede mirar a través del polvo donde nacen las estrellas y ver galaxias lejanísimas.</p>
     </div>
     <img class="ilus flota" src="assets/svg/james-webb.svg" alt="Ilustración del telescopio James Webb con sus 18 espejos dorados y su parasol">
   </div>
 
   <div class="datos aparece" role="list">
-    <article class="dato" role="listitem"><span class="cifra">6,5 m</span><h3>Un espejo gigante</h3><p>Su espejo principal mide 6,5 metros y está hecho de <b>18 piezas hexagonales</b> cubiertas con una capa muy fina de oro, que refleja muy bien la luz infrarroja. Viajó doblado, como un origami, y se abrió en el espacio.</p></article>
-    <article class="dato" role="listitem"><span class="cifra">5 capas</span><h3>Una sombrilla espacial</h3><p>Tiene un parasol de 5 capas del tamaño de una cancha de tenis. Lo protege del calor del Sol, la Tierra y la Luna.</p></article>
-    <article class="dato" role="listitem"><span class="cifra">−200 °C</span><h3>Necesita mucho frío</h3><p>Sus instrumentos trabajan a más de 200 grados bajo cero. Si estuvieran calientes, su propio calor taparía la débil luz infrarroja que llega de lejos.</p></article>
-    <article class="dato" role="listitem"><span class="cifra">1,5 M km</span><h3>Vive muy lejos</h3><p>Está a unos 1,5 millones de kilómetros de la Tierra, cerca de un punto llamado <b>L2</b>. Eso es unas cuatro veces más lejos que la Luna.</p></article>
+    <article class="dato" role="listitem"><span class="cifra">18</span><p>espejos dorados forman su espejo principal de 6,5 metros.</p></article>
+    <article class="dato" role="listitem"><span class="cifra">1,5 M km</span><p>de distancia de la Tierra, unas cuatro veces más lejos que la Luna.</p></article>
+    <article class="dato" role="listitem"><span class="cifra">−200 °C</span><p>Sus instrumentos trabajan con mucho frío, protegidos por un parasol de 5 capas.</p></article>
+    <article class="dato" role="listitem"><span class="cifra">2022</span><p>Envió sus primeras imágenes: miles de galaxias y nubes donde nacen estrellas.</p></article>
   </div>
 
-  <div class="infra aparece">
-    <div class="infra-texto">
-      <h3>¿Por qué usa luz infrarroja?</h3>
-      <p>La luz infrarroja es un tipo de luz que nuestros ojos no pueden ver, pero que sentimos como calor. El Webb la usa por dos razones:</p>
-      <ul>
-        <li><b>Atraviesa el polvo.</b> Las estrellas nacen dentro de nubes de polvo que tapan la luz visible. La infrarroja pasa a través de ellas.</li>
-        <li><b>Llega desde muy lejos.</b> La luz de las galaxias más lejanas se “estira” mientras viaja por el universo y llega a nosotros como luz infrarroja.</li>
-      </ul>
-      <p class="nota">Mueve el control para comparar. Es una ilustración, no una foto real.</p>
-    </div>
-    <figure class="comparador">
-      <div class="lienzo-infra" id="lienzo-infra"></div>
-      <label class="control"><span>Ojos humanos</span><input type="range" id="rango-infra" min="0" max="100" value="45" aria-label="Comparar luz visible e infrarroja"><span>Ojos del Webb</span></label>
-    </figure>
-  </div>
-
-  <div class="aparece">
-    <h3 class="subtitulo">Lo que el Webb nos ha mostrado</h3>
-    <div class="descubre" id="webb-descubre"></div>
-    <div id="webb-imagenes" class="ciencia"></div>
-  </div>
+  <figure class="comparador aparece">
+    <div class="lienzo-infra" id="lienzo-infra"></div>
+    <label class="control"><span>Ojos humanos</span><input type="range" id="rango-infra" min="0" max="100" value="45" aria-label="Comparar luz visible e infrarroja"><span>Ojos del Webb</span></label>
+    <figcaption class="nota">Mueve el control: con luz infrarroja aparecen las estrellas escondidas en el polvo. Es una ilustración, no una foto real.</figcaption>
+  </figure>
+  <div id="webb-imagenes" class="ciencia"></div>
 </section>
 
 <!-- ============ SECCIÓN 3 · DISCO DE ORO ============ -->
 <section id="disco" class="estacion tono-disco">
   <div class="cab aparece">
-    <p class="paso">Estación 2 de 5 · Hablarle al universo</p>
-    <h2>El Disco de Oro de las Voyager</h2>
+    <p class="paso">Estación 5 de 5 · Hablarle al universo</p>
+    <h2>El Disco de Oro, en breve</h2>
   </div>
 
   <div class="dos aparece">
@@ -113,8 +135,8 @@
       <img class="disco-grande" src="assets/svg/disco-de-oro.svg" alt="">
     </div>
     <div class="texto">
-      <p class="grande">Es un disco de cobre bañado en oro, de unos 30 centímetros, que viaja en las dos naves <b>Voyager</b>. Las Voyager despegaron en <b>1977</b> para estudiar los planetas gigantes, y cada una lleva una copia del disco.</p>
-      <p>Lo preparó un grupo de personas dirigido por el científico <b>Carl Sagan</b>. Su idea fue que, si alguna vez otros seres inteligentes encuentran la nave, puedan saber quiénes somos y de dónde venimos. Es como una <b>botella con un mensaje lanzada al océano del espacio</b>.</p>
+      <p class="grande">Es un disco bañado en oro que viaja desde <b>1977</b> en las dos naves <b>Voyager</b>. Lleva imágenes, sonidos, música y saludos de la Tierra.</p>
+      <p>Es como una <b>botella con un mensaje lanzada al océano del espacio</b>: si alguien lo encuentra, podrá saber quiénes somos. Hoy la Voyager 1 es el objeto humano que más lejos ha llegado.</p>
     </div>
   </div>
 
@@ -124,65 +146,10 @@
     <div class="panel" id="panel" role="tabpanel" aria-live="polite"></div>
   </div>
 
-  <div class="viaje aparece">
-    <h3 class="subtitulo">Su viaje hasta hoy</h3>
-    <svg class="senales" viewBox="0 0 800 160" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
-      <defs><radialGradient id="tierra2" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#9FE6F2"/><stop offset=".55" stop-color="#2F7FC1"/><stop offset="1" stop-color="#151B43"/></radialGradient></defs>
-      <circle cx="60" cy="80" r="34" fill="url(#tierra2)"/>
-      <path d="M48 62c10-4 18 2 15 9s-12 4-16 11 0 14 6 15" fill="none" stroke="#7FD48A" stroke-width="5" stroke-linecap="round"/>
-      <path class="trazo" d="M100 80 H 700" stroke="#E5A94B" stroke-width="3" stroke-dasharray="3 12" stroke-linecap="round"/>
-      <g class="sonda"><rect x="-10" y="-5" width="20" height="10" rx="2" fill="#C9C6E6"/><circle cx="0" cy="-14" r="11" fill="none" stroke="#F5F3FF" stroke-width="3"/><circle cx="0" cy="6" r="5" fill="#E5A94B"/></g>
-      <circle cx="740" cy="60" r="3" fill="#F5F3FF"/><circle cx="770" cy="100" r="2" fill="#74D7E8"/><circle cx="720" cy="120" r="2" fill="#F5F3FF"/>
-    </svg>
-    <ol class="linea">
-      <li><b>1977</b><span>Despegan Voyager 2 (agosto) y Voyager 1 (septiembre).</span></li>
-      <li><b>1979–1989</b><span>Visitan Júpiter, Saturno, Urano y Neptuno y envían imágenes a la Tierra.</span></li>
-      <li><b>2012</b><span>Voyager 1 sale de la burbuja del Sol y entra al espacio interestelar. Voyager 2 lo logra en 2018.</span></li>
-      <li><b>Hoy</b><span>Voyager 1 es el objeto hecho por humanos que más lejos ha llegado, a más de 24.000 millones de kilómetros.</span></li>
-    </ol>
-  </div>
-
-  <div class="puente aparece">
-    <div><img class="ico" src="assets/svg/james-webb.svg" alt=""><h3>El Webb escucha</h3><p>Recibe la luz que llega desde el universo para entenderlo mejor.</p></div>
-    <div class="flechas" aria-hidden="true"><span>⇠</span><span>⇢</span></div>
-    <div><img class="ico" src="assets/svg/disco-de-oro.svg" alt=""><h3>El Disco habla</h3><p>Lleva hacia el universo un mensaje sobre quiénes somos.</p></div>
-    <p class="puente-texto">La ciencia necesita las dos cosas: <b>observar</b> con instrumentos y <b>comunicar</b> lo que sabemos.</p>
-  </div>
-
   <div class="quiz aparece">
     <h3 class="subtitulo">Pon a prueba tu misión</h3>
     <div id="quiz"></div>
   </div>
-</section>
-
-<!-- ============ SECCIÓN 4 · ENTREVISTAS ============ -->
-<section id="entrevistas" class="estacion">
-  <div class="cab aparece">
-    <p class="paso">Estación 3 de 5 · Archivo de entrevistas</p>
-    <h2 id="video-titulo">Entrevista</h2>
-    <p class="nota" id="video-desc"></p>
-  </div>
-  <div id="video" class="video aparece"></div>
-</section>
-
-<!-- ============ SECCIÓN 5 · FOTOGRAFÍAS ============ -->
-<section id="fotos" class="estacion">
-  <div class="cab aparece">
-    <p class="paso">Estación 4 de 5 · Galería</p>
-    <h2>Nuestras fotografías</h2>
-    <p class="nota" id="fotos-estado"></p>
-  </div>
-  <div id="galeria" class="galeria"></div>
-</section>
-
-<!-- ============ SECCIÓN 6 · AUDIOS ============ -->
-<section id="audios" class="estacion">
-  <div class="cab aparece">
-    <p class="paso">Estación 5 de 5 · Señales de radio</p>
-    <h2>Archivo de audios</h2>
-    <p class="nota">Toca ▶ para escuchar cada transmisión.</p>
-  </div>
-  <div id="lista-audios" class="audios"></div>
 </section>
 
 <!-- ============ SECCIÓN 7 · MENSAJE FINAL ============ -->

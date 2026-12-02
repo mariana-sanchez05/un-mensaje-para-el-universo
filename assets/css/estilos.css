@@ -58,7 +58,7 @@ h1 .letra{display:inline-block;opacity:0;transform:translateY(.5em) rotate(8deg)
 @keyframes destello{0%,90%,100%{color:var(--blanco)}94%{color:#FFE3A3}}
 .sub{color:var(--oro);font-family:"Fredoka",sans-serif;font-size:clamp(19px,4.8vw,26px);font-weight:500;margin:0 0 .6em;line-height:1.3}
 .intro{color:var(--tenue);max-width:34em;margin:0 0 1.5em}
-.portada-escena{position:relative;height:min(84vw,440px)}
+.portada-escena{position:relative;height:min(66vw,440px)}
 .orbitas{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:rgba(116,215,232,.22);stroke-width:1.2;overflow:visible}
 .luna{transform-origin:200px 200px;animation:gira 18s linear infinite}
 .planeta{animation:flota 9s ease-in-out infinite}
@@ -101,12 +101,14 @@ h3{font-size:22px;line-height:1.2;margin:0 0 .4em;font-weight:600}
 .dato{background:var(--vidrio);border:1px solid var(--borde);border-radius:20px;padding:20px;transition:transform .3s,border-color .3s}
 .dato:hover{transform:translateY(-4px) rotate(-.4deg);border-color:var(--oro)}
 .dato p{margin:0;color:var(--tenue);font-size:16px}
+.datos{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:900px){.datos{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .cifra{display:block;font-size:34px;font-weight:700;color:var(--webb);line-height:1.1;margin-bottom:6px}
 
 /* Comparador infrarrojo */
 .infra{display:grid;gap:24px;margin-top:48px;align-items:center}
 .infra ul{padding-left:1.1em;margin:0 0 .8em}.infra li{margin-bottom:.5em;color:var(--tenue)}
-.comparador{margin:0}
+.comparador{margin:36px auto 0;max-width:720px}
 .lienzo-infra{position:relative;aspect-ratio:4/3;border-radius:20px;overflow:hidden;border:1px solid var(--borde)}
 .lienzo-infra svg{position:absolute;inset:0;width:100%;height:100%}
 .control{display:flex;align-items:center;gap:10px;margin-top:12px}
@@ -255,3 +257,17 @@ blockquote{font-size:clamp(24px,5.6vw,38px);line-height:1.28;max-width:24em;marg
   h1 .letra{opacity:1;transform:none}
   .js .aparece{opacity:1;transform:none}
 }
+
+/* ---------- Énfasis en entrevistas, fotos y audios ---------- */
+.lead{font-size:clamp(18px,2.3vw,21px);color:var(--blanco);max-width:40em;margin:.6em 0 0;line-height:1.5}
+#entrevistas{background:radial-gradient(80% 60% at 50% 0%,rgba(116,215,232,.12),transparent 70%)}
+#fotos{background:radial-gradient(80% 60% at 0% 0%,rgba(112,68,165,.22),transparent 70%)}
+#audios{background:radial-gradient(80% 60% at 100% 0%,rgba(116,215,232,.12),transparent 70%)}
+.accesos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px;max-width:440px}
+.accesos a{display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px 6px;border-radius:16px;background:var(--vidrio);border:1px solid var(--borde);color:var(--blanco);text-decoration:none;font-weight:700;font-size:15px;transition:transform .2s,border-color .2s}
+.accesos a:hover,.accesos a:focus-visible{transform:translateY(-3px);border-color:var(--oro)}
+.ico-a{font-size:20px;color:var(--oro)}
+.foto{margin:0;display:flex;flex-direction:column;gap:6px}
+.foto figcaption{font-size:14px;color:var(--tenue);line-height:1.35;padding:0 2px}
+.foto figcaption b{display:block;color:var(--blanco);font-size:15px}
+.video .marco{max-width:960px}

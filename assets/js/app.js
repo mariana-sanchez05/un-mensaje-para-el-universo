@@ -142,30 +142,36 @@
   });
   zonaQ.append(marcador);
 
-  /* ---------- 6. Entrevista en video ---------- */
-  const v = C.entrevista || {};
-  if (!vacio(v.titulo)) $('video-titulo').textContent = v.titulo;
-  if (!vacio(v.descripcion)) $('video-desc').textContent = v.descripcion;
+  /* ---------- 6. Entrevistas en video ---------- */
   const zonaVideo = $('video');
   const idYouTube = url => { const m = String(url).match(/(?:youtu\.be\/|v=|embed\/|shorts\/|live\/)([\w-]{11})/); return m ? m[1] : null; };
-  if (vacio(v.enlace)) {
-    zonaVideo.append(pendiente('Próximamente', 'La entrevista se está terminando de editar. Muy pronto podrás verla aquí.'));
-  } else if (v.tipo === 'youtube' && idYouTube(v.enlace)) {
-    const id = idYouTube(v.enlace);
-    const marco = el('div', 'marco');
-    const btn = el('button', 'portada-video'); btn.setAttribute('aria-label', 'Reproducir la entrevista');
-    const img = el('img'); img.alt = ''; img.src = vacio(v.portada) ? `https://i.ytimg.com/vi/${id}/hqdefault.jpg` : v.portada;
-    btn.append(img, el('span', 'play', '▶'));
-    btn.onclick = () => { const f = el('iframe'); f.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1`; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.title = v.titulo || 'Entrevista'; marco.innerHTML = ''; marco.append(f); };
-    marco.append(btn); zonaVideo.append(marco);
-    const a = el('a', 'enlace-video', 'Si no se reproduce, ábrelo en YouTube ↗'); a.href = v.enlace; a.target = '_blank'; a.rel = 'noopener'; zonaVideo.append(a);
-  } else if (v.tipo === 'archivo') {
-    const marco = el('div', 'marco'); const vid = el('video'); vid.controls = true; vid.preload = 'metadata'; vid.playsInline = true; vid.src = v.enlace; if (!vacio(v.portada)) vid.poster = v.portada;
-    vid.onerror = () => { zonaVideo.innerHTML = ''; zonaVideo.append(pendiente('Próximamente', 'El video todavía no está disponible.')); };
-    marco.append(vid); zonaVideo.append(marco);
-  } else {
-    zonaVideo.append(pendiente('Próximamente', 'El video todavía no está disponible.'));
+  const lista = Array.isArray(C.entrevistas) ? C.entrevistas : (C.entrevista ? [C.entrevista] : []);
+  const conVideo = lista.filter(v => !vacio(v.enlace));
+  if (!conVideo.length) {
+    zonaVideo.append(pendiente('Próximamente', 'Las entrevistas se están terminando de editar. Muy pronto podrás verlas aquí.'));
   }
+  conVideo.forEach(v => {
+    const art = el('article', 'entrevista');
+    const marco = el('div', 'marco');
+    const id = idYouTube(v.enlace);
+    if (v.tipo === 'youtube' && id) {
+      const btn = el('button', 'portada-video'); btn.setAttribute('aria-label', 'Reproducir ' + (v.titulo || 'la entrevista'));
+      const img = el('img'); img.alt = ''; img.src = vacio(v.portada) ? `https://i.ytimg.com/vi/${id}/hqdefault.jpg` : v.portada;
+      btn.append(img, el('span', 'play', '▶'));
+      btn.onclick = () => { const f = el('iframe'); f.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1`; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true; f.title = v.titulo || 'Entrevista'; marco.innerHTML = ''; marco.append(f); };
+      marco.append(btn);
+    } else if (v.tipo === 'archivo') {
+      const vid = el('video'); vid.controls = true; vid.preload = 'metadata'; vid.playsInline = true; vid.src = v.enlace; if (!vacio(v.portada)) vid.poster = v.portada;
+      vid.onerror = () => art.replaceWith(pendiente(v.titulo || 'Entrevista', 'Este video todavía no está disponible.'));
+      marco.append(vid);
+    } else { zonaVideo.append(pendiente(v.titulo || 'Entrevista', 'Este video todavía no está disponible.')); return; }
+    art.append(marco);
+    const info = el('div', 'info-video');
+    info.append(el('h3', null, v.titulo || 'Entrevista'));
+    if (!vacio(v.descripcion)) info.append(el('p', null, v.descripcion));
+    if (v.tipo === 'youtube') { const a = el('a', 'enlace-video', 'Si no se reproduce, ábrela en YouTube ↗'); a.href = v.enlace; a.target = '_blank'; a.rel = 'noopener'; info.append(a); }
+    art.append(info); zonaVideo.append(art);
+  });
 
   /* ---------- 7. Galería y visor ---------- */
   const fotos = Array.isArray(C.fotos) ? C.fotos : [];

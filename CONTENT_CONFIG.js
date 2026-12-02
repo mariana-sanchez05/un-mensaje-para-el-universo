@@ -34,17 +34,16 @@ window.CONTENT_CONFIG = {
     audios: "Escucha nuestras voces: cada audio es un pequeño mensaje que quisimos compartir."
   },
 
-  /* ---------- 2. Entrevista en video ----------
-     tipo: "youtube"  -> pega en "enlace" el link del video de YouTube.
-     tipo: "archivo"  -> pega en "enlace" la ruta, ej. "assets/video/entrevista.mp4"
-     Mientras "enlace" esté vacío se muestra "Próximamente". */
-  entrevista: {
-    titulo: "Entrevista",
-    descripcion: "",
-    portada: "",          /* ej. "assets/video/portada-entrevista.jpg" */
-    tipo: "youtube",
-    enlace: ""
-  },
+  /* ---------- 2. Entrevistas en video ----------
+     Hay un bloque { ... } por cada entrevista. Para agregar otra, copia un bloque completo.
+     tipo: "youtube"  -> pega en "enlace" el link del video de YouTube (recomendado: "No listado").
+     tipo: "archivo"  -> pega en "enlace" la ruta, ej. "assets/video/entrevista-1.mp4"
+     Mientras "enlace" esté vacío, esa entrevista se muestra como "Próximamente". */
+  entrevistasIntro: "Conversamos con personas que nos ayudaron a entender el universo. Mira sus respuestas.",
+  entrevistas: [
+    { titulo: "Entrevista 1", descripcion: "", portada: "", tipo: "youtube", enlace: "" },
+    { titulo: "Entrevista 2", descripcion: "", portada: "", tipo: "youtube", enlace: "" }
+  ],
 
   /* ---------- 2b. Imágenes científicas del James Webb (OPCIONAL) ----------
      Imágenes oficiales descargadas de esawebb.org o webb.nasa.gov.
@@ -56,7 +55,7 @@ window.CONTENT_CONFIG = {
     { archivo: "", titulo: "", credito: "" }
   ],
 
-  /* ---------- 3. Las 23 fotografías ----------
+  /* ---------- 3. Las 24 fotografías ----------
      archivo: nombre del archivo dentro de assets/images/  (ej. "foto-01.jpg")
      titulo y descripcion son opcionales. */
   fotos: [
@@ -82,7 +81,8 @@ window.CONTENT_CONFIG = {
     { id: "FOTO_20", archivo: "", titulo: "", descripcion: "" },
     { id: "FOTO_21", archivo: "", titulo: "", descripcion: "" },
     { id: "FOTO_22", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_23", archivo: "", titulo: "", descripcion: "" }
+    { id: "FOTO_23", archivo: "", titulo: "", descripcion: "" },
+    { id: "FOTO_24", archivo: "", titulo: "", descripcion: "" }
   ],
 
   /* ---------- 4. Audios ----------

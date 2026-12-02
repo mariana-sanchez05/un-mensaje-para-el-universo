@@ -29,7 +29,13 @@ window.CONTENT_CONFIG = {
 
   /* ---------- 1b. Mensajes cortos de cada sección ----------
      Una o dos frases que se leen arriba de las fotos y de los audios. */
+  titulos: {
+    fotos: "Rostros que vamos a recordar",
+    colegios: "Colegios expandidos"
+  },
+
   mensajes: {
+    colegios: "",
     fotos: "Así vivimos nuestro proyecto. Toca cada foto para verla en grande y leer su historia.",
     audios: "Escucha nuestras voces: cada audio es un pequeño mensaje que quisimos compartir."
   },
@@ -42,7 +48,20 @@ window.CONTENT_CONFIG = {
   entrevistasIntro: "Conversamos con personas que nos ayudaron a entender el universo. Mira sus respuestas.",
   entrevistas: [
     { titulo: "Entrevista 1", descripcion: "", portada: "", tipo: "youtube", enlace: "" },
-    { titulo: "Entrevista 2", descripcion: "", portada: "", tipo: "youtube", enlace: "" }
+    { titulo: "Entrevista 2", descripcion: "", portada: "", tipo: "youtube", enlace: "" },
+    { titulo: "Entrevista 3", descripcion: "", portada: "", tipo: "youtube", enlace: "" },
+    { titulo: "Entrevista 4", descripcion: "", portada: "", tipo: "youtube", enlace: "" },
+    { titulo: "Entrevista 5", descripcion: "", portada: "", tipo: "youtube", enlace: "" },
+    { titulo: "Entrevista 6", descripcion: "", portada: "", tipo: "youtube", enlace: "" },
+    { titulo: "Entrevista 7", descripcion: "", portada: "", tipo: "youtube", enlace: "" },
+    { titulo: "Entrevista 8", descripcion: "", portada: "", tipo: "youtube", enlace: "" },
+    { titulo: "Entrevista 9", descripcion: "", portada: "", tipo: "youtube", enlace: "" },
+    { titulo: "Entrevista 10", descripcion: "", portada: "", tipo: "youtube", enlace: "" },
+    { titulo: "Entrevista 11", descripcion: "", portada: "", tipo: "youtube", enlace: "" },
+    { titulo: "Entrevista 12", descripcion: "", portada: "", tipo: "youtube", enlace: "" },
+    { titulo: "Entrevista 13", descripcion: "", portada: "", tipo: "youtube", enlace: "" },
+    { titulo: "Entrevista 14", descripcion: "", portada: "", tipo: "youtube", enlace: "" },
+    { titulo: "Entrevista 15", descripcion: "", portada: "", tipo: "youtube", enlace: "" }
   ],
 
   /* ---------- 2b. Imágenes científicas del James Webb (OPCIONAL) ----------
@@ -55,8 +74,8 @@ window.CONTENT_CONFIG = {
     { archivo: "", titulo: "", credito: "" }
   ],
 
-  /* ---------- 3. Las 24 fotografías ----------
-     archivo: nombre del archivo dentro de assets/images/  (ej. "foto-01.jpg")
+  /* ---------- 3. Rostros que vamos a recordar (19 fotos) ----------
+     archivo: nombre del archivo dentro de assets/images/  (ej. "rostro-01.jpg")
      titulo y descripcion son opcionales. */
   fotos: [
     { id: "FOTO_01", archivo: "", titulo: "", descripcion: "" },
@@ -77,12 +96,22 @@ window.CONTENT_CONFIG = {
     { id: "FOTO_16", archivo: "", titulo: "", descripcion: "" },
     { id: "FOTO_17", archivo: "", titulo: "", descripcion: "" },
     { id: "FOTO_18", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_19", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_20", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_21", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_22", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_23", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_24", archivo: "", titulo: "", descripcion: "" }
+    { id: "FOTO_19", archivo: "", titulo: "", descripcion: "" }
+  ],
+
+  /* ---------- 3b. Colegios expandidos (10 fotos) ----------
+     archivo: nombre dentro de assets/images/colegios/  (ej. "colegio-01.jpg") */
+  fotosColegios: [
+    { id: "COLEGIO_01", archivo: "", titulo: "", descripcion: "" },
+    { id: "COLEGIO_02", archivo: "", titulo: "", descripcion: "" },
+    { id: "COLEGIO_03", archivo: "", titulo: "", descripcion: "" },
+    { id: "COLEGIO_04", archivo: "", titulo: "", descripcion: "" },
+    { id: "COLEGIO_05", archivo: "", titulo: "", descripcion: "" },
+    { id: "COLEGIO_06", archivo: "", titulo: "", descripcion: "" },
+    { id: "COLEGIO_07", archivo: "", titulo: "", descripcion: "" },
+    { id: "COLEGIO_08", archivo: "", titulo: "", descripcion: "" },
+    { id: "COLEGIO_09", archivo: "", titulo: "", descripcion: "" },
+    { id: "COLEGIO_10", archivo: "", titulo: "", descripcion: "" }
   ],
 
   /* ---------- 4. Audios ----------
@@ -95,5 +124,26 @@ window.CONTENT_CONFIG = {
      // { nombre: "Nombre del audio", descripcion: "De qué trata", archivo: "audio-01.mp3" },
   */
   audios: [
+    { nombre: "Audio 1", descripcion: "", archivo: "" },
+    { nombre: "Audio 2", descripcion: "", archivo: "" },
+    { nombre: "Audio 3", descripcion: "", archivo: "" },
+    { nombre: "Audio 4", descripcion: "", archivo: "" },
+    { nombre: "Audio 5", descripcion: "", archivo: "" },
+    { nombre: "Audio 6", descripcion: "", archivo: "" },
+    { nombre: "Audio 7", descripcion: "", archivo: "" },
+    { nombre: "Audio 8", descripcion: "", archivo: "" },
+    { nombre: "Audio 9", descripcion: "", archivo: "" },
+    { nombre: "Audio 10", descripcion: "", archivo: "" },
+    { nombre: "Audio 11", descripcion: "", archivo: "" },
+    { nombre: "Audio 12", descripcion: "", archivo: "" },
+    { nombre: "Audio 13", descripcion: "", archivo: "" },
+    { nombre: "Audio 14", descripcion: "", archivo: "" },
+    { nombre: "Audio 15", descripcion: "", archivo: "" },
+    { nombre: "Audio 16", descripcion: "", archivo: "" },
+    { nombre: "Audio 17", descripcion: "", archivo: "" },
+    { nombre: "Audio 18", descripcion: "", archivo: "" },
+    { nombre: "Audio 19", descripcion: "", archivo: "" },
+    { nombre: "Audio 20", descripcion: "", archivo: "" },
+    { nombre: "Audio 21", descripcion: "", archivo: "" }
   ]
 };

@@ -173,39 +173,15 @@
     art.append(info); zonaVideo.append(art);
   });
 
-  /* ---------- 7. Galería y visor ---------- */
-  const fotos = Array.isArray(C.fotos) ? C.fotos : [];
-  const listas = fotos.map((f, i) => ({ ...f, n: i + 1 })).filter(f => !vacio(f.archivo));
-  $('fotos-estado').textContent = listas.length === fotos.length
-    ? `${fotos.length} fotografías. Toca una para verla en grande.`
-    : `${listas.length} de ${fotos.length} fotografías cargadas. Toca una para verla en grande.`;
-  const galeria = $('galeria');
+  /* ---------- 7. Galerías y visor ---------- */
   const num = n => String(n).padStart(2, '0');
-  fotos.forEach((f, i) => {
-    if (vacio(f.archivo)) {
-      const ficha = el('div', 'ficha vacia'); ficha.append(el('b', null, num(i + 1)), el('span', null, 'Foto pendiente')); galeria.append(ficha); return;
-    }
-    const ficha = el('button', 'ficha'); ficha.setAttribute('aria-label', `Ver fotografía ${i + 1}` + (f.titulo ? ': ' + f.titulo : ''));
-    const img = el('img'); img.src = 'assets/images/' + f.archivo; img.alt = f.titulo || `Fotografía ${i + 1} del proyecto`; img.loading = 'lazy';
-    img.onerror = () => { ficha.replaceWith(Object.assign(el('div', 'ficha vacia'), { innerHTML: '' })); };
-    ficha.append(img, el('span', 'n', num(i + 1)));
-    ficha.onclick = () => abrir(listas.findIndex(x => x.n === i + 1));
-    const caja = el('figure', 'foto'); caja.append(ficha);
-    if (!vacio(f.titulo) || !vacio(f.descripcion)) {
-      const cap = el('figcaption');
-      if (!vacio(f.titulo)) cap.append(el('b', null, f.titulo));
-      if (!vacio(f.descripcion)) cap.append(el('span', null, f.descripcion));
-      caja.append(cap);
-    }
-    galeria.append(caja);
-  });
-  const visor = $('visor'); let actual = 0, ultimoFoco = null;
+  const visor = $('visor'); let listas = [], total = 0, carpeta = '', actual = 0, ultimoFoco = null;
   const pintar = () => {
     const f = listas[actual];
-    $('visor-img').src = 'assets/images/' + f.archivo; $('visor-img').alt = f.titulo || `Fotografía ${f.n}`;
-    $('visor-num').textContent = `${num(f.n)} / ${num(fotos.length)}`; $('visor-tit').textContent = f.titulo || ''; $('visor-desc').textContent = f.descripcion || '';
+    $('visor-img').src = carpeta + f.archivo; $('visor-img').alt = f.titulo || `Fotografía ${f.n}`;
+    $('visor-num').textContent = `${num(f.n)} / ${num(total)}`; $('visor-tit').textContent = f.titulo || ''; $('visor-desc').textContent = f.descripcion || '';
   };
-  const abrir = i => { if (i < 0) return; actual = i; ultimoFoco = document.activeElement; visor.hidden = false; document.body.style.overflow = 'hidden'; pintar(); $('visor-cerrar').focus(); };
+  const abrir = (lista, tot, dir, i) => { if (i < 0) return; listas = lista; total = tot; carpeta = dir; actual = i; ultimoFoco = document.activeElement; visor.hidden = false; document.body.style.overflow = 'hidden'; pintar(); $('visor-cerrar').focus(); };
   const cerrar = () => { visor.hidden = true; document.body.style.overflow = ''; if (ultimoFoco) ultimoFoco.focus(); };
   const paso = d => { actual = (actual + d + listas.length) % listas.length; pintar(); };
   $('visor-cerrar').onclick = cerrar; $('visor-ant').onclick = () => paso(-1); $('visor-sig').onclick = () => paso(1);
@@ -214,6 +190,35 @@
   let x0 = null;
   visor.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
   visor.addEventListener('touchend', e => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) paso(dx < 0 ? 1 : -1); x0 = null; });
+
+  const crearGaleria = (fotos, dir, galeria, estado) => {
+    if (!galeria) return;
+    fotos = Array.isArray(fotos) ? fotos : [];
+    const lista = fotos.map((f, i) => ({ ...f, n: i + 1 })).filter(f => !vacio(f.archivo));
+    if (estado) estado.textContent = lista.length === fotos.length
+      ? `${fotos.length} fotografías. Toca una para verla en grande.`
+      : `${lista.length} de ${fotos.length} fotografías cargadas. Toca una para verla en grande.`;
+    fotos.forEach((f, i) => {
+      if (vacio(f.archivo)) {
+        const ficha = el('div', 'ficha vacia'); ficha.append(el('b', null, num(i + 1)), el('span', null, 'Foto pendiente')); galeria.append(ficha); return;
+      }
+      const ficha = el('button', 'ficha'); ficha.setAttribute('aria-label', `Ver fotografía ${i + 1}` + (f.titulo ? ': ' + f.titulo : ''));
+      const img = el('img'); img.src = dir + f.archivo; img.alt = f.titulo || `Fotografía ${i + 1}`; img.loading = 'lazy';
+      ficha.append(img, el('span', 'n', num(i + 1)));
+      ficha.onclick = () => abrir(lista, fotos.length, dir, lista.findIndex(x => x.n === i + 1));
+      const caja = el('figure', 'foto'); caja.append(ficha);
+      img.onerror = () => { const v = el('div', 'ficha vacia'); v.append(el('b', null, num(i + 1)), el('span', null, 'Foto pendiente')); caja.replaceWith(v); };
+      if (!vacio(f.titulo) || !vacio(f.descripcion)) {
+        const cap = el('figcaption');
+        if (!vacio(f.titulo)) cap.append(el('b', null, f.titulo));
+        if (!vacio(f.descripcion)) cap.append(el('span', null, f.descripcion));
+        caja.append(cap);
+      }
+      galeria.append(caja);
+    });
+  };
+  crearGaleria(C.fotos, 'assets/images/', $('galeria'), $('fotos-estado'));
+  crearGaleria(C.fotosColegios, 'assets/images/colegios/', $('galeria-colegios'), $('colegios-estado'));
 
   /* ---------- 8. Audios ---------- */
   const audios = (Array.isArray(C.audios) ? C.audios : []).filter(a => !vacio(a.archivo));

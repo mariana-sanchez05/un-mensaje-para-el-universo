@@ -35,7 +35,7 @@ window.CONTENT_CONFIG = {
   },
 
   mensajes: {
-    colegios: "Son salidas escolares para conocer lugares nuevos.",
+    colegios: "Porque aprender no cabe en un salón. En nuestras salidas escolares salimos a descubrir lugares nuevos, a mirar el mundo con curiosidad y a crear recuerdos juntos.",
     fotos: "Así vivimos nuestro proyecto. Toca cada foto para verla en grande y leer su historia.",
     audios: "Escucha nuestras voces: cada audio es un pequeño mensaje que quisimos compartir."
   },

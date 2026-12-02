@@ -20,8 +20,8 @@
   --gutter:max(5vw,16px);
 }
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:100px}
-body{margin:0;background:var(--espacio);color:var(--blanco);font:17px/1.6 "Nunito",system-ui,sans-serif;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:100px;overflow-x:hidden}
+body{margin:0;background:var(--espacio);color:var(--blanco);font:17px/1.6 "Nunito",system-ui,sans-serif;overflow-x:hidden;width:100%;position:relative}
 img{max-width:100%;display:block}
 button{font:inherit;color:inherit;cursor:pointer}
 [hidden]{display:none!important}
@@ -278,3 +278,16 @@ blockquote{font-size:clamp(24px,5.6vw,38px);line-height:1.28;max-width:24em;marg
 .info-video{padding:16px 20px 20px}
 .info-video h3{margin:0 0 4px}
 .info-video p{margin:0;color:var(--tenue)}
+
+/* ---------- Ajustes para celular: nada se sale de la pantalla ---------- */
+.portada,.estacion,.final{overflow:hidden}
+@keyframes onda{0%{transform:scale(.92);opacity:.7}100%{transform:scale(1.4);opacity:0}}
+.ficha img{object-fit:contain;background:#05081a}
+.ficha:hover img{transform:scale(1.03)}
+@media(max-width:420px){
+  h1{font-size:clamp(38px,11.5vw,48px)}
+  h2{font-size:clamp(28px,8.6vw,36px)}
+  .disco-wrap{right:4%}
+  .accesos a{font-size:14px}
+  .control span{font-size:10px}
+}

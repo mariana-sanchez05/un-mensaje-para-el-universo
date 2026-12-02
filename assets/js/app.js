@@ -150,7 +150,7 @@
   if (!conVideo.length) {
     zonaVideo.append(pendiente('Próximamente', 'Las entrevistas se están terminando de editar. Muy pronto podrás verlas aquí.'));
   }
-  conVideo.forEach(v => {
+  conVideo.forEach((v, k) => {
     const art = el('article', 'entrevista');
     const marco = el('div', 'marco');
     const id = idYouTube(v.enlace);
@@ -170,7 +170,7 @@
     } else { zonaVideo.append(pendiente(v.titulo || 'Entrevista', 'Este video todavía no está disponible.')); return; }
     art.append(marco);
     const info = el('div', 'info-video');
-    info.append(el('h3', null, v.titulo || 'Entrevista'));
+    info.append(el('span', 'etiqueta', 'Entrevista ' + String(k + 1).padStart(2, '0')), el('h3', 'nombre-deco', v.titulo || 'Entrevista'));
     if (!vacio(v.descripcion)) info.append(el('p', null, v.descripcion));
     if (v.tipo === 'youtube') { const a = el('a', 'enlace-video', 'Si no se reproduce, ábrela en YouTube ↗'); a.href = v.enlace; a.target = '_blank'; a.rel = 'noopener'; info.append(a); }
     art.append(info); zonaVideo.append(art);
@@ -213,7 +213,7 @@
       img.onerror = () => { const v = el('div', 'ficha vacia'); v.append(el('b', null, num(i + 1)), el('span', null, 'Foto pendiente')); caja.replaceWith(v); };
       if (!vacio(f.titulo) || !vacio(f.descripcion)) {
         const cap = el('figcaption');
-        if (!vacio(f.titulo)) cap.append(el('b', null, f.titulo));
+        if (!vacio(f.titulo)) cap.append(el('b', 'nombre-deco', f.titulo));
         if (!vacio(f.descripcion)) cap.append(el('span', null, f.descripcion));
         caja.append(cap);
       }
@@ -231,11 +231,11 @@
   if (!audios.length) {
     zonaA.append(pendiente('Transmisiones en camino', 'Los audios de las estudiantes aparecerán aquí muy pronto.'));
   }
-  audios.forEach(a => {
+  audios.forEach((a, k) => {
     const card = el('article', 'audio');
     const audio = new Audio(); audio.preload = 'metadata'; audio.src = 'assets/audio/' + a.archivo;
     const btn = el('button', 'boton-audio', '▶'); btn.setAttribute('aria-label', 'Reproducir ' + (a.nombre || 'audio'));
-    const h = el('h3', null, a.nombre || 'Audio');
+    const h = el('div', 'titulo-audio'); h.append(el('span', 'etiqueta', 'Transmisión ' + String(k + 1).padStart(2, '0')), el('h3', 'nombre-deco', a.nombre || 'Audio'));
     const desc = el('p', 'desc', a.descripcion || '');
     const pista = el('div', 'pista');
     const ondas = el('span', 'ondas'); ondas.innerHTML = '<i></i><i></i><i></i><i></i><i></i>';

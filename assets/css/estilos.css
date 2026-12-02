@@ -302,3 +302,17 @@ blockquote{font-size:clamp(24px,5.6vw,38px);line-height:1.28;max-width:24em;marg
 .entrevista .marco video{object-fit:contain;background:#000}
 .info-video{padding:10px 12px 14px}
 .info-video h3{font-size:17px}
+
+/* ---------- Nombres decorados (audios, entrevistas y rostros) ---------- */
+.nombre-deco{font-family:"Pacifico","Fredoka",cursive;font-weight:400;letter-spacing:.01em;line-height:1.25;
+  background:linear-gradient(90deg,#FFE3A3,var(--oro) 45%,var(--webb));-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 0 10px rgba(229,169,75,.35));display:inline-block;padding:0 .12em .08em 0}
+.nombre-deco::before{content:"✦ ";-webkit-text-fill-color:var(--turquesa);color:var(--turquesa);font-family:"Nunito",sans-serif;font-size:.7em;vertical-align:.18em}
+.audio h3.nombre-deco,.info-video h3.nombre-deco{font-size:22px;margin:0}
+.foto figcaption b.nombre-deco{font-size:18px;text-align:center;display:block}
+.etiqueta{display:block;font-family:"Audiowide",sans-serif;font-size:11px;letter-spacing:.06em;color:var(--turquesa);text-transform:uppercase}
+.titulo-audio{min-width:0}
+.audio .desc:empty{display:none}
+.audio:hover .nombre-deco,.entrevista:hover .nombre-deco{animation:brilloNombre 1.6s ease-in-out}
+@keyframes brilloNombre{50%{filter:drop-shadow(0 0 16px rgba(255,227,163,.8))}}
+@media(max-width:420px){.audio h3.nombre-deco,.info-video h3.nombre-deco{font-size:19px}}

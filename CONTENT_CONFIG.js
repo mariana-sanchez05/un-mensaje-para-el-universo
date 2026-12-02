@@ -74,30 +74,32 @@ window.CONTENT_CONFIG = {
     { archivo: "", titulo: "", credito: "" }
   ],
 
-  /* ---------- 3. Rostros que vamos a recordar (20 fotos) ----------
+  /* ---------- 3. Rostros que vamos a recordar (22 fotos) ----------
      archivo: nombre del archivo dentro de assets/images/  (ej. "rostro-01.jpg")
      titulo y descripcion son opcionales. */
   fotos: [
-    { id: "FOTO_01", archivo: "rostro-01.jpg", titulo: "", descripcion: "" },
-    { id: "FOTO_02", archivo: "rostro-02.jpg", titulo: "", descripcion: "" },
-    { id: "FOTO_03", archivo: "rostro-03.jpg", titulo: "", descripcion: "" },
-    { id: "FOTO_04", archivo: "rostro-04.jpg", titulo: "", descripcion: "" },
-    { id: "FOTO_05", archivo: "rostro-05.jpg", titulo: "", descripcion: "" },
-    { id: "FOTO_06", archivo: "rostro-06.jpg", titulo: "", descripcion: "" },
-    { id: "FOTO_07", archivo: "rostro-07.jpg", titulo: "", descripcion: "" },
-    { id: "FOTO_08", archivo: "rostro-08.jpg", titulo: "", descripcion: "" },
-    { id: "FOTO_09", archivo: "rostro-09.jpg", titulo: "", descripcion: "" },
-    { id: "FOTO_10", archivo: "rostro-10.jpg", titulo: "", descripcion: "" },
-    { id: "FOTO_11", archivo: "rostro-11.jpg", titulo: "", descripcion: "" },
-    { id: "FOTO_12", archivo: "rostro-12.jpg", titulo: "", descripcion: "" },
-    { id: "FOTO_13", archivo: "rostro-13.jpg", titulo: "", descripcion: "" },
-    { id: "FOTO_14", archivo: "rostro-14.jpg", titulo: "", descripcion: "" },
-    { id: "FOTO_15", archivo: "rostro-15.jpg", titulo: "", descripcion: "" },
-    { id: "FOTO_16", archivo: "rostro-16.jpg", titulo: "", descripcion: "" },
-    { id: "FOTO_17", archivo: "rostro-17.jpg", titulo: "", descripcion: "" },
-    { id: "FOTO_18", archivo: "rostro-18.jpg", titulo: "", descripcion: "" },
-    { id: "FOTO_19", archivo: "rostro-19.jpg", titulo: "", descripcion: "" },
-    { id: "FOTO_20", archivo: "rostro-20.jpg", titulo: "", descripcion: "" }
+    { id: "FOTO_01", archivo: "rostro-01.jpg", titulo: "Maximiliano", descripcion: "" },
+    { id: "FOTO_02", archivo: "rostro-02.jpg", titulo: "Antonia", descripcion: "" },
+    { id: "FOTO_03", archivo: "rostro-03.jpg", titulo: "Sara Nicolle", descripcion: "" },
+    { id: "FOTO_04", archivo: "rostro-04.jpg", titulo: "Zahira", descripcion: "" },
+    { id: "FOTO_05", archivo: "rostro-05.jpg", titulo: "Sara Maria", descripcion: "" },
+    { id: "FOTO_06", archivo: "rostro-06.jpg", titulo: "Martina", descripcion: "" },
+    { id: "FOTO_07", archivo: "rostro-07.jpg", titulo: "Samuel", descripcion: "" },
+    { id: "FOTO_08", archivo: "rostro-08.jpg", titulo: "Jeronimo Ramirez", descripcion: "" },
+    { id: "FOTO_09", archivo: "rostro-09.jpg", titulo: "Ashly", descripcion: "" },
+    { id: "FOTO_10", archivo: "rostro-10.jpg", titulo: "Damian", descripcion: "" },
+    { id: "FOTO_11", archivo: "rostro-11.jpg", titulo: "Lyonhel", descripcion: "" },
+    { id: "FOTO_12", archivo: "rostro-12.jpg", titulo: "Maria Antonia", descripcion: "" },
+    { id: "FOTO_13", archivo: "rostro-13.jpg", titulo: "Laura", descripcion: "" },
+    { id: "FOTO_14", archivo: "rostro-14.jpg", titulo: "Luciana", descripcion: "" },
+    { id: "FOTO_15", archivo: "rostro-15.jpg", titulo: "Salvatore", descripcion: "" },
+    { id: "FOTO_16", archivo: "rostro-16.jpg", titulo: "Jeronimo Giraldo", descripcion: "" },
+    { id: "FOTO_17", archivo: "rostro-17.jpg", titulo: "Antonella", descripcion: "" },
+    { id: "FOTO_18", archivo: "rostro-18.jpg", titulo: "Violeta", descripcion: "" },
+    { id: "FOTO_19", archivo: "rostro-19.jpg", titulo: "Mariana", descripcion: "" },
+    { id: "FOTO_20", archivo: "rostro-20.jpg", titulo: "Maria Clara", descripcion: "" },
+    { id: "FOTO_21", archivo: "rostro-21.jpg", titulo: "Jeronimo D", descripcion: "" },
+    { id: "FOTO_22", archivo: "rostro-22.jpg", titulo: "Jeronimo Matias", descripcion: "" }
   ],
 
   /* ---------- 3b. Colegios expandidos (10 fotos) ----------

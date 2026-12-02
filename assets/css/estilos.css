@@ -291,3 +291,5 @@ blockquote{font-size:clamp(24px,5.6vw,38px);line-height:1.28;max-width:24em;marg
   .accesos a{font-size:14px}
   .control span{font-size:10px}
 }
+#galeria .ficha{aspect-ratio:3/4}
+#galeria .ficha img{object-fit:cover;object-position:50% 30%}

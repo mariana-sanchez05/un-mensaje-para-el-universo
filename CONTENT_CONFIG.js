@@ -36,7 +36,7 @@ window.CONTENT_CONFIG = {
 
   mensajes: {
     colegios: "Porque aprender no cabe en un salón. En nuestras salidas escolares salimos a descubrir lugares nuevos, a mirar el mundo con curiosidad y a crear recuerdos juntos.",
-    fotos: "Así vivimos nuestro proyecto. Toca cada foto para verla en grande y leer su historia.",
+    fotos: "Cada rostro es parte de esta misión. Juntos miramos las estrellas y aprendimos a hacernos preguntas sobre el universo.",
     audios: "Escucha nuestras voces: cada audio es un pequeño mensaje que quisimos compartir."
   },
 
@@ -78,25 +78,25 @@ window.CONTENT_CONFIG = {
      archivo: nombre del archivo dentro de assets/images/  (ej. "rostro-01.jpg")
      titulo y descripcion son opcionales. */
   fotos: [
-    { id: "FOTO_01", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_02", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_03", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_04", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_05", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_06", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_07", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_08", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_09", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_10", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_11", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_12", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_13", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_14", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_15", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_16", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_17", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_18", archivo: "", titulo: "", descripcion: "" },
-    { id: "FOTO_19", archivo: "", titulo: "", descripcion: "" }
+    { id: "FOTO_01", archivo: "rostro-01.jpg", titulo: "", descripcion: "" },
+    { id: "FOTO_02", archivo: "rostro-02.jpg", titulo: "", descripcion: "" },
+    { id: "FOTO_03", archivo: "rostro-03.jpg", titulo: "", descripcion: "" },
+    { id: "FOTO_04", archivo: "rostro-04.jpg", titulo: "", descripcion: "" },
+    { id: "FOTO_05", archivo: "rostro-05.jpg", titulo: "", descripcion: "" },
+    { id: "FOTO_06", archivo: "rostro-06.jpg", titulo: "", descripcion: "" },
+    { id: "FOTO_07", archivo: "rostro-07.jpg", titulo: "", descripcion: "" },
+    { id: "FOTO_08", archivo: "rostro-08.jpg", titulo: "", descripcion: "" },
+    { id: "FOTO_09", archivo: "rostro-09.jpg", titulo: "", descripcion: "" },
+    { id: "FOTO_10", archivo: "rostro-10.jpg", titulo: "", descripcion: "" },
+    { id: "FOTO_11", archivo: "rostro-11.jpg", titulo: "", descripcion: "" },
+    { id: "FOTO_12", archivo: "rostro-12.jpg", titulo: "", descripcion: "" },
+    { id: "FOTO_13", archivo: "rostro-13.jpg", titulo: "", descripcion: "" },
+    { id: "FOTO_14", archivo: "rostro-14.jpg", titulo: "", descripcion: "" },
+    { id: "FOTO_15", archivo: "rostro-15.jpg", titulo: "", descripcion: "" },
+    { id: "FOTO_16", archivo: "rostro-16.jpg", titulo: "", descripcion: "" },
+    { id: "FOTO_17", archivo: "rostro-17.jpg", titulo: "", descripcion: "" },
+    { id: "FOTO_18", archivo: "rostro-18.jpg", titulo: "", descripcion: "" },
+    { id: "FOTO_19", archivo: "rostro-19.jpg", titulo: "", descripcion: "" }
   ],
 
   /* ---------- 3b. Colegios expandidos (10 fotos) ----------
